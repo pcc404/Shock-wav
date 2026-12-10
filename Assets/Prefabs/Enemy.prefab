@@ -11,8 +11,7 @@ GameObject:
   - component: {fileID: 7294043054052193052}
   - component: {fileID: 3097354246706430468}
   - component: {fileID: 5386787243645360994}
-  - component: {fileID: 6970036572155857252}
-  - component: {fileID: 2729649034883247040}
+  - component: {fileID: 5136157527189928776}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Enemy
@@ -339,28 +338,7 @@ MonoBehaviour:
     handleAnimatorIK: 0
   fsmTemplate: {fileID: 0}
   eventHandlerComponentsAdded: 0
---- !u!65 &6970036572155857252
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6619613226406433985}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1.3389621, y: 1.3735304, z: 0.7148998}
-  m_Center: {x: -0.02692759, y: 0.022764683, z: 0.013098523}
---- !u!136 &2729649034883247040
+--- !u!136 &5136157527189928776
 CapsuleCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -379,10 +357,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
+  m_Radius: 0.7992096
+  m_Height: 3.1660805
   m_Direction: 1
-  m_Center: {x: 0, y: -1, z: 0}
+  m_Center: {x: 0.0027923584, y: -0.6395874, z: 0}
 --- !u!1001 &8906046852730847458
 PrefabInstance:
   m_ObjectHideFlags: 0

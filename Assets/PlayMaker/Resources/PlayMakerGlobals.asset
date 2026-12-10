@@ -46,3 +46,4 @@ MonoBehaviour:
   events:
   - Unpause
   - PlayerDead
+  - EnemySpanwerDetectedPlayer
