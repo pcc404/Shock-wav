@@ -859,9 +859,33 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1996437373982908342, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.540001
+      objectReference: {fileID: 0}
     - target: {fileID: 2706148450762897135, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
       propertyPath: fsm.variables.floatVariables.Array.data[0].value
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 4166351278737987596, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: fsm.states.Array.data[0].actionData.fsmFloatParams.Array.data[1].value
+      value: -3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4166351278737987596, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: fsm.states.Array.data[0].actionData.fsmFloatParams.Array.data[4].value
+      value: -40
+      objectReference: {fileID: 0}
+    - target: {fileID: 4166351278737987596, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: fsm.states.Array.data[0].actionData.fsmFloatParams.Array.data[5].value
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 6748829986490949509, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6802797241336744993, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8325979550718782687, guid: 8d0a40f9087671849aae5f8c1b9ef6e4, type: 3}
       propertyPath: m_Name
