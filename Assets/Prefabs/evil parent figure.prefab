@@ -1160,7 +1160,7 @@ MonoBehaviour:
     - name: detect player
       description: 'detects an object
 
-        with the player tag touching it.'
+        with the player tag.'
       colorIndex: 0
       position:
         serializedVersion: 2
